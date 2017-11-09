@@ -21,8 +21,10 @@ classify the images by tags.
 Second, we need the system to identify similar images in order to reduce the total amount of the images.  
 Then, we need to build database for the images and tags.  
 We decided to to work on 2 projects: Sergei will work on similar images, and i will work on tags.  
-For the beginning of my project there will be use of python language and google vision api.
-
+For the beginning of my project there will be use of python language and google vision api.  
+  
+### 22/10/2017 - 31/10/2017  
+I learned python language and google api.  
 
 
 ## November 2017

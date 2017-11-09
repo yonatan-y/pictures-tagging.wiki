@@ -27,4 +27,16 @@ For the beginning of my project there will be use of python language and google 
 I learned python language and google api.  
 
 
-## November 2017
+## November 2017  
+
+### 2/11/2017  
+**<u>Meeting</u>**  
+**Attendees:** Miriam Allalouf, Yonatan Yadid.  
+**Location:** Miriam's office, JCE.  
+**Content:** We discussed mainly about google vision api.  
+I explained to Miriam how this api works in terms of programming.  
+Miriam guided me to start writing code that make use of the api.  
+In addition, i should learn more about the structure of the data received by the api,  
+and what is important/relevant about the data.  
+
+

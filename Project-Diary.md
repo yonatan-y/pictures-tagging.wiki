@@ -10,8 +10,8 @@ This includes meetings contents, noteworthy events, work progress, etc.
 ### 1/10/2017      
 
 **<u>Meeting</u>**    
-**Attendees:** Miriam Allalouf, Royi Itzhak, Hadar Miller, Sergei Levine, Yonatan Yadid  
-**Location:** The National Library of Israel, Givat Ram  
+**Attendees:** Miriam Allalouf, Royi Itzhak, Hadar Miller, Sergei Levine, Yonatan Yadid.  
+**Location:** The National Library of Israel, Givat Ram.  
 **Content:** This is the first meeting with head of information systems department, Hadar Miller.  
 Hadar told us that the national library possess a very large amount of images.  
 Hadar described to us one of the final goals from our collaboration: the national library would like  

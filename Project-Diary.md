@@ -16,7 +16,7 @@ This includes meetings contents, noteworthy events, work progress, etc.
 Hadar told us that the national library possess a very large amount of images.  
 Hadar described to us one of the final goals from our collaboration: the national library would like  
 to have sort of search engine free for users, that allows to search images by names (tags).  
-In order to reach this goal, in general, first we need the system to identify each image by its content and   
+In order to reach this goal, in general, first we need the system to identify each image by its content and 
 classify the images by tags.  
 Second, we need the system to identify similar images in order to reduce the total amount of the images.  
 Then, we need to build database for the images and tags.  

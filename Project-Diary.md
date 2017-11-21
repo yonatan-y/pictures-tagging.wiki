@@ -24,7 +24,7 @@ We decided to to work on 2 projects: Sergei will work on similar images, and i w
 For the beginning of my project there will be use of python language and google vision api.  
   
 ### 22/10/2017 - 31/10/2017
-I learned python language and google api.  
+I learned python language and google vision api.  
 
 
 ## November 2017  
@@ -35,8 +35,33 @@ I learned python language and google api.
 **Location:** Miriam's office, JCE.  
 **Content:** We discussed mainly about google vision api.  
 I explained to Miriam how this api works in terms of programming.  
-Miriam guided me to start writing code that make use of the api.  
+Miriam guided me to start writing code that makes use of the api.  
 In addition, i should learn more about the structure of the data received by the api,  
 and what is important/relevant about the data.  
+
+### 3/11/2017 - 16/11/17  
+1) I wrote the proposal report and conducted a market survey.  
+   The market survey is also written as a chapter in the report.  
+2) I implemented the first python program for picture tagging (issue #1).  
+   The program gets a picture and returns tags by using google vision api.  
+
+### 19/11/2017  
+**<u>Meeting</u>**  
+**Attendees:** Miriam Allalouf, Yonatan Yadid.  
+**Location:** Miriam's office, JCE.  
+**Content:** In the first part of the meeting Miriam reviewed the proposal report  
+that i wrote and gave me a feedback.  
+In the second part of the meeting i showed Miriam my python program for picture tagging.  
+I also updated Miriam about several things that i found out during the work:  
+- There are different features for tagging in the vision api that can be used like  
+logos detection, labels datection, landmarks detection etc.  
+Each feature can be used seperately for a specific picture.  
+The current program supports in labels datection.  
+- There are two important limitations about the vision api: it supports some specific  
+picture pormats, and it supports pictures with maximum size of 4MB.  
+  
+Hence, we should ask the contact person of the national library about their pictures repository.  
+In the third part of the meeting we discussed about the destinations for alpha version and beta version.  
+
 
 

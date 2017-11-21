@@ -39,7 +39,7 @@ Miriam guided me to start writing code that makes use of the api.
 In addition, i should learn more about the structure of the data received by the api,  
 and what is important/relevant about the data.  
 
-### 3/11/2017 - 16/11/17  
+### 3/11/2017 - 16/11/2017  
 1) I wrote the proposal report and conducted a market survey.  
    The market survey is also written as a chapter in the report.  
 2) I implemented the first python program for picture tagging (issue #1).  

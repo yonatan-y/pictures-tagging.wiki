@@ -61,7 +61,9 @@ The current program supports in labels datection.
 picture pormats, and it supports pictures with maximum size of 4MB.  
   
 Hence, we should ask the contact person of the national library about their pictures repository.  
-In the third part of the meeting we discussed about the destinations for alpha version and beta version.  
+In the third part of the meeting we discussed about the destinations for alpha version  
+and beta version.  
+Also, we decided to use Elasticsearch as a database and a search engine for the project.  
 
 
 

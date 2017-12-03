@@ -65,5 +65,13 @@ In the third part of the meeting we discussed about the destinations for alpha v
 and beta version.  
 Also, we decided to use Elasticsearch as a database and a search engine for the project.  
 
+### 20/11/2017 - 28/11/2017  
+1) I learned about [Elasticsearch](https://www.elastic.co/products/elasticsearch), and read the documentation of it.  
+2) I added more detection options to the program (isuue #2).  
+
+
+  
+ 
+
 
 

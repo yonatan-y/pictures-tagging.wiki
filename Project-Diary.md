@@ -101,6 +101,12 @@ This includes the number of tags, additional information except from the tag
 description, tags with common words, and any other detection type data.  
 All of the given images will meet the limitations of the vision api.  
 A unique ID is the name of the image.  
+I should add text detection (for images like maps or posters), and 2 options to change  
+an image (in case of faces detection there should be an option to draw a frame  
+around the faces and an option to cut the faces from the image).  
+I will get an access to a server of the national library and a small repository  
+of images to run different tests.  
+
 
 
 

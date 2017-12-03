@@ -69,6 +69,34 @@ Also, we decided to use Elasticsearch as a database and a search engine for the 
 1) I learned about [Elasticsearch](https://www.elastic.co/products/elasticsearch), and read the documentation of it.  
 2) I added more detection options to the program (isuue #2).  
 
+### 30/11/2017  
+**<u>Meeting</u>**  
+**Attendees:** Hadar Miller, Elishai, Miriam Allalouf, Yonatan Yadid.  
+**Location:** The National Library of Israel, Givat Ram.  
+**Content:** At this meeting i first met my contact person (Elishai).  
+The purposes of the meeting were:  
+* To update everyone about my progress so far.  
+* To ask questions that are necessary to proceed.  
+* To discuss about the continuation of the project.  
+  
+I told about my implementation for the detection options and explained about the  
+received data for each option.  
+My questions:  
+* How many tags should be stored for each image?  
+* What other information should be stored except from the tag description?  
+* Is there a need to redefine and merge tags with common words?  
+* What detection type should be used for each image?  
+* What are the different sizes and formats of the images?  
+* What is the unique ID of an image?  
+  
+My notes:  
+* All of the data is represented in english.  
+There is an option to use Google Translate API in order to translate to hebrew.  
+* Each detection type can be used separately, and the structure of the data depends  
+on the detection type.  
+
+
+
 
   
  

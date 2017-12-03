@@ -94,6 +94,14 @@ My notes:
 There is an option to use Google Translate API in order to translate to hebrew.  
 * Each detection type can be used separately, and the structure of the data depends  
 on the detection type.  
+  
+Answers summarization and project continuation:  
+For the beginning there should be stored as much data as possible.  
+This includes the number of tags, additional information except from the tag  
+description, tags with common words, and any other detection type data.  
+All of the given images will meet the limitations of the vision api.  
+A unique ID is the name of the image.  
+
 
 
 

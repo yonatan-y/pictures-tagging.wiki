@@ -2,7 +2,8 @@ In this section you can read all about the course of the project, from the begin
 This includes meetings contents, noteworthy events, work progress, etc.  
   
 * [October 2017](#october-2017)  
-* [November 2017](#november-2017)
+* [November 2017](#november-2017)  
+* [December 2017](#december-2017)
   
 
 ## October 2017  
@@ -71,7 +72,7 @@ Also, we decided to use Elasticsearch as a database and a search engine for the 
 
 ### 30/11/2017  
 **<u>Meeting</u>**  
-**Attendees:** Hadar Miller, Elishai, Miriam Allalouf, Yonatan Yadid.  
+**Attendees:** Hadar Miller, Elishai Cohen, Miriam Allalouf, Yonatan Yadid.  
 **Location:** The National Library of Israel, Givat Ram.  
 **Content:** At this meeting i first met my contact person (Elishai).  
 The purposes of the meeting were:  
@@ -106,6 +107,31 @@ an image (in case of faces detection there should be an option to draw a frame
 around the faces and an option to cut the faces from the image).  
 I will get an access to a server of the national library and a small repository  
 of images to run different tests.  
+  
+
+## December 2017  
+
+### 5/12/2017 - 8/12/2017  
+1) I added text detection option and learned about the response from the vision api  
+for this type of detection.  
+I tried to conclude what information in the response may be useful for the needs of  
+the national library.  
+One important conclusion it that there are possibilities to find the location of the  
+text in the image and extract the text fron the image.  
+In this way it will allow to mark the text appearance in the image, or search images  
+by the actual text - a big advantage for a search engine.  
+2) I implemented the options to mark or cut faces in images (issue #4).  
+
+### 14/12/2017 - 20/12/2017  
+Except for the alpha version implementation we decided on, at the last meeting  
+Hadar and Elishai described another task they want to accomplish :  
+they would like to take a pretty massive amount of images and run a labels detection  
+and data storing on all of these images by a single command, meaning continuous program.  
+My goal was to log all needed details when running a command like that.  
+I also tried to measure and estimate the scalability depending on several criteria  
+e.g. the amount of images, size of images, type of detection, and type of storage.  
+
+ 
 
 
 

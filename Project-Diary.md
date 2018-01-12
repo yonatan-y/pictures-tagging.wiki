@@ -131,6 +131,25 @@ My goal was to log all needed details when running a command like that.
 I also tried to measure and estimate the scalability depending on several criteria  
 e.g. the amount of images, size of images, type of detection, and type of storage.  
 
+### 22/12/2017 - 31/12/2017  
+I worked on the code for data storing (issue #5).  
+After implementing the basic needed functions such as indexing, deleting and  
+getting documents from storage, i did the first checks without resources of the  
+national library (neither server for the storage, nor images repository).  
+My elasticsearch database was installed locally on my computer, and the images  
+repository was a collection i gathered from different places.  
+When everything will be checked and ready for use, it is just a decision of how  
+to configurate the real database depending on the real repository and wanted  
+processing (in terms of storage size).  
+During this work i found that the range of the data to save for each detection  
+type for a single image is between 0.1MB - 2MB.  
+After reading the elasticsearch documentation i found that there is a possibility  
+to store documents of at least 100MB, which is enough for all detection types  
+together, but it will be more efficient to create a different index for each  
+detection type.  
+Therefore i opened issue #7.  
+
+ 
  
 
 

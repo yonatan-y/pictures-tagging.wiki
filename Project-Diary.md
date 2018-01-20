@@ -4,6 +4,7 @@ This includes meetings contents, noteworthy events, work progress, etc.
 * [October 2017](#october-2017)  
 * [November 2017](#november-2017)  
 * [December 2017](#december-2017)
+* [January 2018](#january-2018)
   
 
 ## October 2017  
@@ -149,6 +150,14 @@ together, but it will be more efficient to create a different index for each
 detection type.  
 Therefore i opened issue #7.  
 
+## January 2018  
+
+### 2/1/2018 - 8/1/2018  
+1) I improved the code for data storing.  
+I added more useful functions for statistics description, and handled  
+errors in the code.  
+2) I created the UML diagrams for the alpha version report.  
+You can find the final diagrams in the repository.  
  
  
 

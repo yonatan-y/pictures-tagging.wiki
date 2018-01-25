@@ -158,6 +158,21 @@ I added more useful functions for statistics description, and handled
 errors in the code.  
 2) I created the UML diagrams for the alpha version report.  
 You can find the final diagrams in the repository.  
+
+### 10/1/2018 - 15/1/2018  
+1) I started working on the interactive terminal menu  
+for the alpha version (issue #6).  
+During the work, because of time constraints, i decided to implement the storage  
+part in alpha version only for the detection type of labels.  
+There is a pretty long work to do in order to change storage functionality  
+for all detection types, so i will do that for the beta version.  
+2) I worked on the alpha version report.  
+I completed all of the new chapters that were added (in addition to the proposal  
+report chapters), and updated the content of the existing chapters such as  
+URD and table of risks.  
+
+
+
  
  
 

@@ -171,7 +171,27 @@ I completed all of the new chapters that were added (in addition to the proposal
 report chapters), and updated the content of the existing chapters such as  
 URD and table of risks.  
 
+### 16/1/2018  
+**<u>Meeting</u>**  
+**Attendees:** Miriam Allalouf, Yonatan Yadid.  
+**Location:** Miriam's office, JCE.  
+**Content:** At this meeting i showed Miriam my progression so far.  
+I showed her the updated alpha version report and described what work  
+is stil need to be done about the report until the submission of the  
+alpha version.  
+Next, i showed her the current interactive terminal menu and its functionality  
+by running the program and testing some examples e.g. tagging a new image,  
+storing a new image, searching images related to a specific tag etc.  
+Next, i showed her the code architecture and explained her about the  
+files/modules, functions, variables and the collaboration in the system.  
+At the end of the meeting we created a contact with Elishai and updated him  
+about the incoming completion of the alpha version.  
+Elishai told us that he added money (200$) to my google account,  
+so i can keep using the google vision api.  
+We agreed to set a meeting at the national library in order to get access  
+to their sever and images repository.  
 
+ 
 
  
  

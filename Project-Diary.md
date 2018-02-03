@@ -5,6 +5,7 @@ This includes meetings contents, noteworthy events, work progress, etc.
 * [November 2017](#november-2017)  
 * [December 2017](#december-2017)
 * [January 2018](#january-2018)
+* [February 2018](#february-2018)
   
 
 ## October 2017  
@@ -190,6 +191,12 @@ Elishai told us that he added money (200$) to my google account,
 so i can keep using the google vision api.  
 We agreed to set a meeting at the national library in order to get access  
 to their sever and images repository.  
+
+### 20/1/2018 - 28/1/2018  
+1) I completed the interactive terminal menu for alpha version.  
+2) I made a powerpoint presentation and a short video for alpha version submission.  
+3) I completed the alpha version report.  
+
 
  
 

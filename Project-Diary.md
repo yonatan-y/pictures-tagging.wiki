@@ -196,6 +196,23 @@ to their sever and images repository.
 1) I completed the interactive terminal menu for alpha version.  
 2) I made a powerpoint presentation and a short video for alpha version submission.  
 3) I completed the alpha version report.  
+  
+## February 2018  
+
+### 1/2/2018 - 9/2/2018  
+1) I added the option to create index for each detection type, so it is  
+stored separately.  
+2) I learned about python gui programming.  
+I decided to use TKinter, which is the python interface to the TK GUI  
+toolkit shipped with python.  
+
+### 20/2/2018  
+**<u>Meeting</u>**  
+**Attendees:** Miriam Allalouf, Royi Itzhak, Sergei Levine, Yonatan Yadid.  
+**Location:** Mevaseret mall  
+**Content:** 
+
+
 
 
  

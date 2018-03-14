@@ -210,7 +210,15 @@ toolkit shipped with python.
 **<u>Meeting</u>**  
 **Attendees:** Miriam Allalouf, Royi Itzhak, Sergei Levine, Yonatan Yadid.  
 **Location:** Mevaseret mall  
-**Content:** 
+**Content:** At this meeting Sergei and I described what we have accomplished  
+so far and what are the final goals (basically, what is the alpha version  
+and what will be in the beta version).  
+The four of us talked about the two projects and how we can integrate them.  
+The main idea: I will store all images that contain faces in a single index,  
+and Sergei will be able to get access to the index in order to run his  
+face recognition on the images.  
+After that we can store his results in the same storage.  
+
 
 
 

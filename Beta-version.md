@@ -14,3 +14,12 @@ can navigate to each one of them through a main menu:
 
 
 **Tag/Store window:**  
+Features:  
+* Open an image from local memory and display it.  
+* Run image proccesing on the selected image (choose from various  
+detection types).  
+* Store results after the image proccesing.  
+* The results will be saved in Elasticsearch index in accordance  
+to the selected detection type (each detection type has its own index).  
+
+

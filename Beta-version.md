@@ -12,8 +12,7 @@ of options.
 This is a local program consists of several windows that the user  
 can navigate to each one of them through a main menu:
 
-
-**Tag/Store window:**  
+### Tag/Store window:  
 Features:  
 * Open an image from local memory and display it.  
 * Run image proccesing on the selected image (choose from various  

@@ -6,6 +6,7 @@ This includes meetings contents, noteworthy events, work progress, etc.
 * [December 2017](#december-2017)
 * [January 2018](#january-2018)
 * [February 2018](#february-2018)
+* [March 2018](#march-2018)
   
 
 ## October 2017  
@@ -218,6 +219,28 @@ The main idea: I will store all images that contain faces in a single index,
 and Sergei will be able to get access to the index in order to run his  
 face recognition on the images.  
 After that we can store his results in the same storage.  
+
+## March 2018  
+
+### 4/3/2018 - 9/3/2018  
+1) I fixed some of the chapters in the alpha version report, according to  
+the notes i received after the submission.  
+2) I drew a sketch of each window in beta version and decided about a general  
+functionality for each window.  
+Full description for beta version can be found [here](https://github.com/yonatan-y/pictures-tagging/wiki/Beta-version).  
+
+### 13/3/2018 - 25/3/2018  
+1) I implemented the main window and the Tag/Store window of beta version.
+2) I added description and explanation to the uml diagrams in the report and wiki.  
+
+### 27/3/2018  
+**<u>Meeting</u>**  
+**Attendees:** Elishai Cohen, Mickael Czarny, Sergei Levine, Yonatan Yadid.  
+**Location:** The National Library of Israel, Givat Ram.  
+**Content:** 
+
+ 
+
 
 
 

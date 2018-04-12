@@ -237,7 +237,15 @@ Full description for beta version can be found [here](https://github.com/yonatan
 **<u>Meeting</u>**  
 **Attendees:** Elishai Cohen, Mickael Czarny, Sergei Levine, Yonatan Yadid.  
 **Location:** The National Library of Israel, Givat Ram.  
-**Content:** 
+**Content:** At this meeting Sergei and i got a short guidance about the research  
+platform of the national library.  
+Also, each one of us received a user name and a password in order to connect  
+to the platform.  
+The platform provides us an images repository and allows us to create virtual  
+machines for testing our projects on the repository.  
+
+
+
 
  
 

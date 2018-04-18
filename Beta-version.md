@@ -21,4 +21,28 @@ detection types).
 * The results will be saved in Elasticsearch index in accordance  
 to the selected detection type (each detection type has its own index).  
 
+### Edit storage window:  
+Features:  
+Display each index in the storage as a separate frame in the window.  
+Each frame that represents index has options to:  
+* See the images that it contains (the images are represented by their  
+unique name and suffix).  
+* Choose and delete (both from window and storage) the chosen images.  
+  
+In order to save runtime and memory space, there is an option to load  
+more content for each index (50 images at once).  
+
+### Search content window:  
+Features:  
+* Search image by the unique id.  
+* Choose where to search (specific indices of all of the indices).  
+* Results will show if the image is in storage or not.  
+* If the image was found in storage, there is an option to see the  
+processing results content.  
+  
+### Search images window:  
+Features:  
+
+
+
 

@@ -31,17 +31,26 @@ unique name and suffix).
   
 In order to save runtime and memory space, there is an option to load  
 more content for each index (50 images at once).  
+**Note:** same image (same id) can be found in all indices.  
 
 ### Search content window:  
 Features:  
 * Search image by the unique id.  
-* Choose where to search (specific indices of all of the indices).  
+* Choose where to search (specific indices or all of the indices).  
 * Results will show if the image is in storage or not.  
 * If the image was found in storage, there is an option to see the  
 processing results content.  
   
 ### Search images window:  
 Features:  
+* Search images by keywords.  
+* Advanced search:  
+1)Choose indices to search in.  
+2)Choose results with a specific level of confidence (or higher).  
+* The results will be displayed on screen.  
+  
+In order to save runtime and memory space, there is an option to load  
+more results (10 images at once).  
 
 
 

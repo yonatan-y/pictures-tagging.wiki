@@ -7,6 +7,8 @@ This includes meetings contents, noteworthy events, work progress, etc.
 * [January 2018](#january-2018)
 * [February 2018](#february-2018)
 * [March 2018](#march-2018)
+* [April 2018](#april-2018)
+* [May 2018](#may-2018)
   
 
 ## October 2017  
@@ -230,7 +232,7 @@ functionality for each window.
 Full description for beta version can be found [here](https://github.com/yonatan-y/pictures-tagging/wiki/Beta-version).  
 
 ### 13/3/2018 - 25/3/2018  
-1) I implemented the main window and the Tag/Store window of beta version.
+1) I implemented the main window and the 'Tag/Store' window of beta version.
 2) I added description and explanation to the uml diagrams in the report and wiki.  
 
 ### 27/3/2018  
@@ -243,6 +245,15 @@ Also, each one of us received a user name and a password in order to connect
 to the platform.  
 The platform provides us an images repository and allows us to create virtual  
 machines for testing our projects on the repository.  
+
+## April 2018  
+
+### 4/4/2018 - 13/4/2018  
+1) I added functionality to the 'Tag/Store' window, including all GUI commands  
+(like commands for buttons) and integration with the modules (tagging.py, storage.py).  
+2) I implemented the 'Edit storage' window.  
+
+
 
 
 

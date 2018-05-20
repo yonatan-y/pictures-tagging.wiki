@@ -253,6 +253,15 @@ machines for testing our projects on the repository.
 (like commands for buttons) and integration with the modules (tagging.py, storage.py).  
 2) I implemented the 'Edit storage' window.  
 
+### 16/4/2018 - 27/4/2018  
+1) I updated the 'Tag/Store' window:  
+one of the final goals in the project is to provide a search options and display images  
+that represent the results of a given search.  
+In order to do that, there is a need to save the path of any image along with its  
+processing results, in the Elasticsearch.  
+2) I added functionality to the 'Edit storage' window.  
+3) I implemented the 'Search content' window.  
+
 
 
 

@@ -262,6 +262,17 @@ processing results, in the Elasticsearch.
 2) I added functionality to the 'Edit storage' window.  
 3) I implemented the 'Search content' window.  
 
+## May 2018  
+
+### 1/5/2018 - 13/5/2018  
+1) I added functionality to the 'Search content' window.  
+2) I signed in to the platform of the national library, and created a virtual machine.  
+I intsalled my system in the virtual machine in order to be able to run the system  
+in the virtual machine, where i can find the images repository that i need to work on.  
+3) I updated alpha.py  
+4) I implemented bulk_processing.py  
+
+
 
 
 

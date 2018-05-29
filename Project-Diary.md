@@ -9,6 +9,7 @@ This includes meetings contents, noteworthy events, work progress, etc.
 * [March 2018](#march-2018)
 * [April 2018](#april-2018)
 * [May 2018](#may-2018)
+* [June 2018](#june-2018)
   
 
 ## October 2017  
@@ -269,8 +270,18 @@ processing results, in the Elasticsearch.
 2) I signed in to the platform of the national library, and created a virtual machine.  
 I intsalled my system in the virtual machine in order to be able to run the system  
 in the virtual machine, where i can find the images repository that i need to work on.  
-3) I updated alpha.py  
-4) I implemented bulk_processing.py  
+3) I updated alpha.py.  
+While working on beta version, i needed to change the code of some existing modules  
+from alpha version (changes like functions parameters and return values).  
+Therefore, i changed the code of alpha.py to support the changes of the used modules.  
+The alpha version will be used for working on the virtual machine because it is easier  
+than a GUI version for that purpose.  
+4) I implemented bulk_processing.py.  
+This file implements the process of tagging and storing a massive amount of images  
+automatically and as fast as possible.  
+It will be used for the images repository provided by the national library.  
+
+
 
 
 

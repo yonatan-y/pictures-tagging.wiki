@@ -281,6 +281,18 @@ This file implements the process of tagging and storing a massive amount of imag
 automatically and as fast as possible.  
 It will be used for the images repository provided by the national library.  
 
+### 16/5/2018 - 24/5/2018  
+1) I worked on the images repository of the national library in the virtual machine.  
+I used my system to run image processing with labels detection and faces detection  
+for each image and save the results for each type (total of 5,000 so far).  
+The results of the faces detection can be beneficial for the project of Sergei.  
+2) I implemented the 'Search images' window.  
+This window should simulate a search engine for all of the images that has been  
+processed already and the results of the images are stored.  
+3) I converted the code of the main module (beta.py) to be represented by class  
+like all other windows in beta version.  
+ 
+
 
 
 

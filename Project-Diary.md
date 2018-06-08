@@ -291,6 +291,12 @@ This window should simulate a search engine for all of the images that has been
 processed already and the results of the images are stored.  
 3) I converted the code of the main module (beta.py) to be represented by class  
 like all other windows in beta version.  
+
+### 27/5/2018 - 31/5/2018  
+1) I implemented functionality to the 'Search images' window.  
+2) I documented the code of all files of beta version.  
+
+
  
 
 

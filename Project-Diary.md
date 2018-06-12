@@ -296,6 +296,27 @@ like all other windows in beta version.
 1) I implemented functionality to the 'Search images' window.  
 2) I documented the code of all files of beta version.  
 
+## June 2018  
+
+### 3/6/2018 - 7/6/2018  
+1) I did minor changes in the code of some files.  
+2) I updated the tests program and ran it on the latest system's version.  
+3) I updated UML diagrams.  
+4) I completed the final report.  
+
+### 10/6/2018  
+**<u>Meeting</u>**  
+**Attendees:** Miriam Allalouf, Yonatan Yadid.  
+**Location:** Miriam's office.  
+**Content:** At this meeting I presented to Miriam the latest version of the  
+implemented system and the final report.  
+Miriam gave me some comments about the report, and we also talked about setting  
+a meeting with Elishai at the national library to show him the progress and  
+the results of the work on their images repository.  
+
+
+
+
 
  
 

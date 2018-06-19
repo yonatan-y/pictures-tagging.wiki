@@ -314,6 +314,12 @@ Miriam gave me some comments about the report, and we also talked about setting
 a meeting with Elishai at the national library to show him the progress and  
 the results of the work on their images repository.  
 
+### 11/6/2018 - 13/6/2018  
+1) I fixed some parts of the final report according to Miriam's comments.  
+2) I made a short presentation and a video for the final submission.  
+
+
+
 
 
 
